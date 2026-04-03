@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌈 유치찬란 구구단 대모험 🎈</title>
+    <!-- 폭죽 애니메이션을 위한 라이브러리 -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- 귀여운 한글 폰트 적용 (Jua) -->
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🌈 신나는 구구단 모험 ✨</h1>
+            <div class="score-board">별 모으기: <span id="score">0</span> ⭐</div>
+            <nav>
+                <button id="btn-learn" class="nav-btn active">📚 학습 모드</button>
+                <button id="btn-quiz" class="nav-btn">🎮 퀴즈 모드</button>
+            </nav>
+        </header>
+
+        <main id="learn-section" class="section active">
+            <h2>몇 단을 배워볼까요? 🤔</h2>
+            <div class="number-buttons">
+                <!-- 2~9 buttons -->
+                <button class="num-btn" data-num="2">2단</button>
+                <button class="num-btn" data-num="3">3단</button>
+                <button class="num-btn" data-num="4">4단</button>
+                <button class="num-btn" data-num="5">5단</button>
+                <button class="num-btn" data-num="6">6단</button>
+                <button class="num-btn" data-num="7">7단</button>
+                <button class="num-btn" data-num="8">8단</button>
+                <button class="num-btn" data-num="9">9단</button>
+            </div>
+            <div id="table-display" class="table-card hidden">
+                <h3 id="table-title"></h3>
+                <ul id="table-list"></ul>
+            </div>
+        </main>
+
+        <main id="quiz-section" class="section hidden">
+            <h2>도전! 구구단 퀴즈 🚀</h2>
+            <div class="quiz-container">
+                <div id="quiz-question" class="question-text">준비되었나요?</div>
+                <div class="options" id="quiz-options">
+                    <!-- Options populated by JS -->
+                </div>
+                <div id="quiz-feedback" class="feedback-text"></div>
+                <button id="btn-next-quiz" class="action-btn hidden">다음 문제 ➡️</button>
+            </div>
+        </main>
+    </div>
+    <script src="app.js?v=2"></script>
+</body>
+</html>
